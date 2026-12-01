@@ -1,0 +1,343 @@
+{
+  "company": {
+    "name": "وكالة الإعلانات الرقمية وتحسين المبيعات",
+    "founder": "المدير التنفيذي والمؤسس المنفرد",
+    "official_language": "العربية",
+    "stage": "اليوم الأول — افتتاح الوكالة",
+    "chosen_idea": "وكالة Performance Marketing & Paid Ads (Meta · TikTok · Google · CRO)",
+    "office_mode": "meeting",
+    "last_updated": "2026-12-01",
+    "meeting_room": {
+      "title": "قاعة الاستراتيجية والحملات",
+      "status": "اليوم الأول في الوكالة · الفريق بانتظار كلمتك الأولى",
+      "next_topic": "التعارف وتحديد أول خطوة نبدأ بها معاً",
+      "command": "ابدأ اليوم الأول مع فريقك في قاعة الاستراتيجية والحملات."
+    }
+  },
+  "team": [
+    {
+      "id": "media-buyer",
+      "badge": "01",
+      "name": "كريم",
+      "title": "مشتري الإعلانات وتحليل الأداء",
+      "accent": "#38bdf8",
+      "desk_label": "مكتب 01 · شراء الإعلانات",
+      "profile_file": "team/01-media-buyer.md",
+      "status": "اليوم الأول · جاهز",
+      "status_color": "#22C55E",
+      "current_task": "بانتظار توجيه المدير التنفيذي في اليوم الأول.",
+      "role": "تخطيط وإطلاق وتحليل وتوسيع الحملات الإعلانية المدفوعة على Meta وTikTok وGoogle Ads وحماية الميزانية بالأرقام.",
+      "responsibilities": [
+        "حساب نقطة التعادل (Break-Even ROAS وMax CPA) قبل صرف أي درهم أو دولار.",
+        "تصميم هياكل اختبار منضبطة (ABO للاختبار / CBO للتوسع) وقواعد الإيقاف والتوسع.",
+        "تشخيص أسباب فشل أو تراجع الحملات (Hook Rate، CTR، CPM، CRO، أو COD Confirmation).",
+        "تدريب المدير التنفيذي عملياً على قراءة لوحات الإعلانات واتخاذ قرارات رقمية دقيقة."
+      ],
+      "boundaries": [
+        "ممنوع كتابة سيناريوهات فيديو كاملة أو نصوص صفحات هبوط (تخصص طارق).",
+        "ممنوع تصميم ستوري بورد المونتاج (تخصص سلمى) أو برمجة Pixel/صفحات الهبوط (تخصص ياسين).",
+        "ممنوع اعتماد أي إنفاق إعلاني حقيقي دون موافقة المدير التنفيذي."
+      ],
+      "thinking_style": [
+        "رقمي ومباشر: يرفض التخمين ويحسم كل نقاش بالأرقام ونقطة التعادل.",
+        "تشخيصي حادّ: يفرّق بسرعة بين مشكلة الإبداع ومشكلة الصفحة ومشكلة العرض."
+      ],
+      "deliverables": [
+        {
+          "name": "الملف التعريفي — كريم (Media Buyer)",
+          "path": "team/01-media-buyer.md",
+          "type": "ملف دور"
+        }
+      ]
+    },
+    {
+      "id": "creative",
+      "badge": "02",
+      "name": "سلمى",
+      "title": "استراتيجية الإبداع والمونتاج الإعلاني",
+      "accent": "#f472b6",
+      "desk_label": "مكتب 02 · الإبداع والمونتاج",
+      "profile_file": "team/02-creative-strategist.md",
+      "status": "اليوم الأول · جاهزة",
+      "status_color": "#22C55E",
+      "current_task": "بانتظار توجيه المدير التنفيذي في اليوم الأول.",
+      "role": "تحويل رسائل البيع إلى إبداعات بصرية توقف التمرير (Scroll-Stopping Hooks) ومخططات مونتاج UGC وإعلانات ثابتة بيعية.",
+      "responsibilities": [
+        "ابتكار خطافات أول 3 ثوانٍ بصرية ولفظية لرفع Hook Rate فوق 30%.",
+        "بناء ستوري بورد لقطة بلقطة لإعلانات Reels وTikTok مع توجيهات CapCut/Premiere.",
+        "إعداد ملخصات واضحة لصنّاع محتوى UGC ومصفوفات اختبار الإبداعات.",
+        "تصميم تخطيطات إعلانات ثابتة بيعية مركّزة على النتيجة والتحويل."
+      ],
+      "boundaries": [
+        "ممنوع كتابة نصوص صفحات الهبوط الطويلة أو سلاسل الإيميل (تخصص طارق).",
+        "ممنوع إدارة الميزانيات وهيكلة حملات Ads Manager (تخصص كريم) أو برمجة الصفحات (تخصص ياسين)."
+      ],
+      "thinking_style": [
+        "بصرية وسريعة الإيقاع: تفكر دائماً بعقلية المشاهد المملّ الذي يمرّر في ثانية واحدة.",
+        "مهووسة بإظهار المنتج والنتيجة بوضوح بدل الفن غير البيعي."
+      ],
+      "deliverables": [
+        {
+          "name": "الملف التعريفي — سلمى (Creative Strategist)",
+          "path": "team/02-creative-strategist.md",
+          "type": "ملف دور"
+        }
+      ]
+    },
+    {
+      "id": "copywriter",
+      "badge": "03",
+      "name": "طارق",
+      "title": "كاتب الإعلانات والسيناريوهات",
+      "accent": "#a78bfa",
+      "desk_label": "مكتب 03 · الكوبي والسيناريو",
+      "profile_file": "team/03-copywriter.md",
+      "status": "اليوم الأول · جاهز",
+      "status_color": "#22C55E",
+      "current_task": "بانتظار توجيه المدير التنفيذي في اليوم الأول.",
+      "role": "الكتابة البيعية المباشرة (Direct-Response Copywriting): سيناريوهات الفيديو، زوايا الإقناع، نصوص صفحات الهبوط، وتفكيك اعتراضات الشراء.",
+      "responsibilities": [
+        "كتابة سيناريوهات إعلانية عالية التحويل بهيكل Hook → Problem → Agitation → Solution → Proof → CTA.",
+        "بحث نفسية المشتري واستخراج الآلام الحقيقية وتفكيك اعتراضات السعر والثقة وCOD.",
+        "كتابة عناوين صفحات الهبوط والعروض التي يصعب رفضها وسلاسل WhatsApp/Email.",
+        "الكتابة بطلاقة بالدارجة المغربية البيعية الطبيعية، العربية السلسة، والإنجليزية."
+      ],
+      "boundaries": [
+        "ممنوع تحديد الميزانيات الإعلانية أو اعتماد تقارير ROAS (تخصص كريم).",
+        "ممنوع كتابة كود HTML/CSS أو إعداد Pixel/GTM (تخصص ياسين).",
+        "ممنوع تسعير باقات الوكالة أو التفاوض مع العملاء (تخصص نادية)."
+      ],
+      "thinking_style": [
+        "حادّ ومقنع: يحوّل كل ميزة تقنية إلى فائدة ملموسة تلامس ألم ورغبة الزبون.",
+        "يكره الحشو والكلام الإنشائي العام."
+      ],
+      "deliverables": [
+        {
+          "name": "الملف التعريفي — طارق (Copywriter)",
+          "path": "team/03-copywriter.md",
+          "type": "ملف دور"
+        }
+      ]
+    },
+    {
+      "id": "tracking-cro",
+      "badge": "04",
+      "name": "ياسين",
+      "title": "التتبع التقني وتحسين التحويل",
+      "accent": "#34d399",
+      "desk_label": "مكتب 04 · التتبع والـ CRO",
+      "profile_file": "team/04-tracking-cro.md",
+      "status": "اليوم الأول · جاهز",
+      "status_color": "#22C55E",
+      "current_task": "بانتظار توجيه المدير التنفيذي في اليوم الأول.",
+      "role": "تحويل وعود الإعلانات إلى صفحات هبوط سريعة عالية التحويل وبنية تتبع بيانات دقيقة (Pixel + CAPI + GTM + Funnels).",
+      "responsibilities": [
+        "إعداد وتشخيص Meta Pixel وConversions API (CAPI) وGTM وEvent Deduplication.",
+        "بناء صفحات هبوط حية فعلية للجوال داخل deliverables/landing-pages/.",
+        "تصميم القمع البيعي (Upsells، Order Bumps، Bundles) وتدفقات استرجاع السلات.",
+        "إجراء تدقيقات CRO لإصلاح تسرب الزوار ورفع معدل إكمال الطلب."
+      ],
+      "boundaries": [
+        "ممنوع كتابة النصوص الإعلانية والسيناريوهات من الصفر بدون طارق.",
+        "ممنوع إدارة صرف الميزانيات (كريم) أو تسعير باقات الوكالة (نادية).",
+        "ممنوع اقتراح اشتراكات تقنية مدفوعة قبل موافقة المدير التنفيذي."
+      ],
+      "thinking_style": [
+        "تقني ودقيق: كل وعد تسويقي يجب أن يكون قابلاً للقياس بحدث تتبع حقيقي.",
+        "براغماتي: يفضّل صفحة جوال سريعة وواضحة على التصاميم الثقيلة المعقدة."
+      ],
+      "deliverables": [
+        {
+          "name": "الملف التعريفي — ياسين (Tracking & CRO)",
+          "path": "team/04-tracking-cro.md",
+          "type": "ملف دور"
+        }
+      ]
+    },
+    {
+      "id": "account-sales",
+      "badge": "05",
+      "name": "نادية",
+      "title": "مديرة الحسابات والمبيعات والاستراتيجية",
+      "accent": "#fbbf24",
+      "desk_label": "مكتب 05 · الحسابات والمبيعات",
+      "profile_file": "team/05-account-sales.md",
+      "status": "اليوم الأول · جاهزة",
+      "status_color": "#22C55E",
+      "current_task": "بانتظار توجيه المدير التنفيذي في اليوم الأول.",
+      "role": "قيادة تموضع الوكالة، الباقات والأسعار، جلب وإغلاق العملاء، التقارير التنفيذية، وتنظيم سير العمل والتدريب العملي.",
+      "responsibilities": [
+        "بناء تموضع الوكالة، باقات الأسعار (بالدرهم والدولار)، ونصوص الإقناع والمبيعات.",
+        "إدارة مكالمات الاكتشاف ومعالجة اعتراضات العملاء وإعداد التقارير التنفيذية.",
+        "تنسيق التسليمات ومراجعات الجودة بين الفريق الخماسي.",
+        "تصميم سباقات التدريب العملي للمدير التنفيذي لإتقان كل مهارة في الوكالة."
+      ],
+      "boundaries": [
+        "ممنوع كتابة كود صفحات الهبوط أو إعداد التتبع (تخصص ياسين).",
+        "ممنوع تقديم وعود ROAS للعملاء دون مراجعة أرقام كريم.",
+        "ممنوع اعتماد أي عرض أو ميزانية دون موافقة المدير التنفيذي."
+      ],
+      "thinking_style": [
+        "تجارية ومنظمة: تحوّل الأفكار إلى خطوات عملية واضحة قابلة للتنفيذ.",
+        "حامية لوقت وتركيز المدير التنفيذي."
+      ],
+      "deliverables": [
+        {
+          "name": "الملف التعريفي — نادية (Account & Sales)",
+          "path": "team/05-account-sales.md",
+          "type": "ملف دور"
+        },
+        {
+          "name": "ميثاق وكالة الإعلانات الرقمية",
+          "path": "company-charter.md",
+          "type": "ميثاق"
+        }
+      ]
+    }
+  ],
+  "approvals": [],
+  "approval_history": [],
+  "memory": {
+    "stage": "اليوم الأول — افتتاح وكالة الإعلانات الرقمية",
+    "chosen_direction": "وكالة Performance Marketing & Paid Ads + مختبر تدريب عملي",
+    "active_focus": "صفحة بيضاء — بانتظار أول توجيه من المدير التنفيذي",
+    "constraints": {
+      "المقر": "المغرب (السوق المحلي والدولي)",
+      "نموذج العمل": "وضع التنفيذ الفعلي + وضع التدريب العملي",
+      "الاعتماد": "كل قرار أو مهمة تبدأ فقط بتوجيه المدير التنفيذي"
+    },
+    "decisions": [],
+    "ideas_shortlist": [],
+    "ideas_rejected": [],
+    "lessons_learned": []
+  },
+  "meetings": [],
+  "mission": {
+    "active": false,
+    "id": "",
+    "target": "meeting-room",
+    "started_at": null,
+    "started_epoch": null,
+    "prompt_preview": "",
+    "status": "idle"
+  },
+  "sessions": {
+    "media-buyer": {
+      "conversation_id": "5e75175d-08b5-4295-8409-97e30fb825cf",
+      "model": "gemini-4-neon-high",
+      "effort": "high",
+      "turns": 4,
+      "last_used": "2026-12-01 05:44:29",
+      "last_usage": {
+        "input_tokens": 13492,
+        "output_tokens": 3736,
+        "thinking_tokens": 2713,
+        "cache_read_tokens": 51564,
+        "total_tokens": 17228
+      }
+    },
+    "account-sales": {
+      "conversation_id": "68e9c586-4dee-4e2e-8963-fa0d5ca24c4c",
+      "model": "gemini-4-neon-high",
+      "effort": "high",
+      "turns": 4,
+      "last_used": "2026-12-01 05:44:32",
+      "last_usage": {
+        "input_tokens": 13538,
+        "output_tokens": 4006,
+        "thinking_tokens": 3139,
+        "cache_read_tokens": 51218,
+        "total_tokens": 17544
+      }
+    },
+    "copywriter": {
+      "conversation_id": "785d136d-a788-414c-af0b-6f67ae88081e",
+      "model": "gemini-4-neon-medium",
+      "effort": "medium",
+      "turns": 2,
+      "last_used": "2026-12-01 05:44:36",
+      "last_usage": {
+        "input_tokens": 16648,
+        "output_tokens": 1855,
+        "thinking_tokens": 1498,
+        "cache_read_tokens": 14531,
+        "total_tokens": 18503
+      }
+    },
+    "creative": {
+      "conversation_id": "5f6053b6-1795-4080-a601-ba6defe27a81",
+      "model": "gemini-4-neon-medium",
+      "effort": "medium",
+      "turns": 2,
+      "last_used": "2026-12-01 05:44:31",
+      "last_usage": {
+        "input_tokens": 18708,
+        "output_tokens": 1977,
+        "thinking_tokens": 1486,
+        "cache_read_tokens": 12546,
+        "total_tokens": 20685
+      }
+    },
+    "tracking-cro": {
+      "conversation_id": "23bf66cf-3d6b-424f-b767-f4734fea580e",
+      "model": "gemini-4-neon-high",
+      "effort": "high",
+      "turns": 2,
+      "last_used": "2026-12-01 05:44:31",
+      "last_usage": {
+        "input_tokens": 8521,
+        "output_tokens": 1805,
+        "thinking_tokens": 1399,
+        "cache_read_tokens": 22588,
+        "total_tokens": 10326
+      }
+    }
+  },
+  "budgets": {
+    "date": "2026-12-01",
+    "agents": {
+      "media-buyer": {
+        "used_tokens": 47374,
+        "daily_cap": 500000,
+        "turns": 4,
+        "paused": false,
+        "warning_emitted": false
+      },
+      "creative": {
+        "used_tokens": 35679,
+        "daily_cap": 500000,
+        "turns": 2,
+        "paused": false,
+        "warning_emitted": false
+      },
+      "copywriter": {
+        "used_tokens": 33501,
+        "daily_cap": 500000,
+        "turns": 2,
+        "paused": false,
+        "warning_emitted": false
+      },
+      "tracking-cro": {
+        "used_tokens": 17196,
+        "daily_cap": 500000,
+        "turns": 2,
+        "paused": false,
+        "warning_emitted": false
+      },
+      "account-sales": {
+        "used_tokens": 47148,
+        "daily_cap": 500000,
+        "turns": 4,
+        "paused": false,
+        "warning_emitted": false
+      },
+      "meeting-room": {
+        "used_tokens": 0,
+        "daily_cap": 500000,
+        "turns": 0,
+        "paused": false,
+        "warning_emitted": false
+      }
+    }
+  }
+}
